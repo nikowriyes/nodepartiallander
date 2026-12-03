@@ -52,8 +52,26 @@ void vector_max() {
     (void)best;
 }
 
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
 extern "C" int hidden_beacon();
-extern "C" void placid_ember();
+extern "C" void brisk_willow();
+extern "C" void swift_bridge();
+extern "C" void subtle_prism();
 extern "C" void golden_thorn();
 
 int main() {
@@ -63,7 +81,11 @@ int main() {
     leading_zeros();
     is_prime();
     vector_max();
-    placid_ember();
+    half_value();
+    vector_reverse();
+    brisk_willow();
+    swift_bridge();
+    subtle_prism();
     golden_thorn();
     return hidden_beacon();
 }
